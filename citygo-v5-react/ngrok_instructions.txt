@@ -1,0 +1,28 @@
+# How to Access Your Local Site via ngrok
+
+## The Problem
+Your local development server (http://localhost:5173) is only accessible from your own computer. Your client cannot see it directly.
+
+## The Solution
+I've set up ngrok to create a public URL that forwards to your local server:
+
+**Public URL:** https://upswing-blast-penknife.ngrok-free.dev
+
+## How It Works
+- This URL forwards all traffic to http://localhost:5173 (your local dev server)
+- It works from anywhere in the world with an internet connection
+- Your client can access the site by visiting this URL in their browser
+- Any changes you make locally (via `npm run dev`) will instantly appear for them
+
+## Instructions for Your Client
+1. Open their web browser
+2. Go to: https://upswing-blast-penknife.ngrok-free.dev
+3. They'll see your City Go Taxi site exactly as you see it locally
+4. The site will stay in sync with your local development server
+
+## Important Notes
+- The tunnel stays active as long as your dev server (`npm run dev`) is running
+- If you restart the dev server, the tunnel will automatically reconnect
+- No additional configuration is needed - it just works
+
+Let me know if you need any help!

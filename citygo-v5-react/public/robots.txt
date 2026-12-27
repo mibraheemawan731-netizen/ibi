@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Optimized for search engines

@@ -1,0 +1,13 @@
+Your local dev server is running at: http://localhost:5173
+
+The ngrok tunnel is configured and working:
+Public URL: https://upswing-blast-penknife.ngrok-free.dev
+
+This URL forwards to your local dev server and is accessible from anywhere on the internet.
+
+To share your work with your client:
+1. Tell them to visit: https://upswing-blast-penknife.ngrok-free.dev
+2. The site will load directly from your local machine
+3. Any changes you make locally (npm run dev) will be instantly visible to them via this URL
+
+Note: The ngrok tunnel will remain active as long as the dev server is running.
